@@ -1,0 +1,64 @@
+{
+  "firma": {
+    "html": "<p>Saludos cordiales,<br>Fideval S.A.</p><br><p><strong>NOTA DE DESCARGO:</strong><br>La información contenida en este correo electrónico está dirigida únicamente al destinatario y es de carácter confidencial, por lo cual es materia de propiedad intelectual y de exclusiva autoría del remitente y/o de la empresa. Esta información no debe ser distribuida ni copiada por ningún medio sin la autorización de FIDEVAL. Si usted ha recibido este mensaje por error, por favor absténgase de utilizar, imprimir, copiar, reenviar, o divulgar cualquier parte del mismo y notifique al remitente. Gracias.</p>",
+    "activo": true
+  },
+  "plantillas_correo": [
+    {
+      "id": "ausencia_apoderado",
+      "asunto": "AUSENCIA APODERADO - {responsable} - {plaza}",
+      "mensaje_html": "<p>Estimados beneficiarios,<br>Buen día.</p><p>Por medio del presente, informamos que, debido a la ausencia temporal del apoderado <strong>{responsable}</strong> en la plaza de <strong>{plaza}</strong>, se podrían presentar demoras en los procesos de legalización y en la entrega de contratos debidamente legalizados. Esta situación podría afectar los tiempos habituales de gestión, por lo que agradecemos tomarlo en consideración.</p><p>Nos encontramos realizando las coordinaciones necesarias para retomar la normalidad en el menor tiempo posible.</p><p>Agradecemos su comprensión.</p>",
+      "variables": ["responsable", "plaza"],
+      "activo": true
+    },
+    {
+      "id": "ausencia_notaria",
+      "asunto": "AUSENCIA NOTARÍA - {responsable} - {plaza}",
+      "mensaje_html": "<p>Estimados beneficiarios,<br>Buen día.</p><p>Por medio del presente, informamos que, debido a la ausencia de la <strong>{responsable}</strong> en la plaza de <strong>{plaza}</strong>, se podrían presentar demoras en los procesos de legalización y en la entrega de contratos debidamente legalizados. Esta situación podría incidir en los tiempos de gestión habituales, por lo que agradecemos considerar este particular.</p><p>Nos encontramos gestionando las alternativas correspondientes para normalizar el servicio a la brevedad.</p><p>Agradecemos su comprensión.</p>",
+      "variables": ["responsable", "plaza"],
+      "activo": true
+    },
+    {
+      "id": "intermitencias_consejo_judicatura",
+      "asunto": "INTERMITENCIAS CONSEJO DE LA JUDICATURA",
+      "mensaje_html": "<p>Estimados beneficiarios,<br>Buen día.</p><p>Por medio del presente, informamos que las notarías a nivel nacional están presentando intermitencias en la plataforma del Consejo de la Judicatura, así como en los procesos de facturación de las diligencias. Debido a esta situación, es posible que las actas presenten demoras en su gestión.</p><p>Nos encontramos realizando el seguimiento correspondiente para que este inconveniente se solucione a la brevedad y así poder cumplir con los tiempos establecidos.</p><p>Agradecemos su comprensión.</p>",
+      "variables": [],
+      "activo": true
+    },
+    {
+      "id": "intermitencias_registro_civil",
+      "asunto": "INTERMITENCIAS REGISTRO CIVIL",
+      "mensaje_html": "<p>Estimados beneficiarios,<br>Buen día.</p><p>Por medio del presente, informamos que el sistema del Registro Civil se encuentra presentando intermitencias a nivel nacional, lo que está afectando la validación de información requerida para la gestión de diligencias. Debido a esta situación, es posible que se presenten demoras en la emisión de actas.</p><p>Nos encontramos realizando el seguimiento correspondiente para que este inconveniente se solucione a la brevedad y así poder cumplir con los tiempos establecidos.</p><p>Agradecemos su comprensión.</p>",
+      "variables": [],
+      "activo": true
+    },
+    {
+      "id": "intermitencias_servicio_internet",
+      "asunto": "INTERMITENCIAS SERVICIO DE INTERNET",
+      "mensaje_html": "<p>Estimados beneficiarios,<br>Buen día.</p><p>Por medio del presente, informamos que se están presentando intermitencias en el servicio de internet de la notaría, lo cual está afectando la correcta ejecución de los procesos operativos y la gestión de diligencias. Debido a esta situación, es posible que se generen demoras en la atención de los requerimientos.</p><p>Nos encontramos gestionando la normalización del servicio para retomar las actividades con total regularidad en el menor tiempo posible.</p><p>Agradecemos su comprensión.</p>",
+      "variables": [],
+      "activo": true
+    },
+    {
+      "id": "intermitencias_servicio_electrico",
+      "asunto": "INTERMITENCIAS SERVICIO ELÉCTRICO",
+      "mensaje_html": "<p>Estimados beneficiarios,<br>Buen día.</p><p>Por medio del presente, informamos que se han presentado intermitencias en el servicio eléctrico, lo cual ha impactado temporalmente la operatividad del sistema de la notaría y la ejecución de diligencias. Como consecuencia, podrían generarse demoras en la gestión de actas.</p><p>Nos encontramos a la espera de la normalización del servicio para que la notaría restablezca sus operaciones en el menor tiempo posible.</p><p>Agradecemos su comprensión.</p>",
+      "variables": [],
+      "activo": true
+    },
+    {
+      "id": "intermitencias_servicio_microsoft",
+      "asunto": "INTERMITENCIAS SERVICIO MICROSOFT",
+      "mensaje_html": "<p>Estimados beneficiarios,<br>Buen día.</p><p>Por medio del presente, informamos que se están presentando intermitencias en los servicios de Microsoft Office, lo cual está afectando el acceso y funcionamiento de las herramientas utilizadas para la gestión de diligencias. Debido a esta situación, es posible que se presenten demoras en la atención de los procesos.</p><p>Nos encontramos monitoreando la situación hasta que el servicio sea restablecido con normalidad.</p><p>Agradecemos su comprensión.</p>",
+      "variables": [],
+      "activo": true
+    },
+    {
+      "id": "intermitencias_servicios_fideval",
+      "asunto": "INTERMITENCIAS SERVICIOS FIDEVAL",
+      "mensaje_html": "<p>Estimados,<br>Buenas tardes.</p><p>Pongo a su conocimiento que actualmente nos encontramos presentando intermitencias en nuestra plataforma de Servicios Fideval, lo cual puede generar demoras en la atención y gestión de su requerimiento.</p><p>Nuestro equipo se encuentra trabajando con las áreas de soporte para solventar el inconveniente a la mayor brevedad posible. Una vez restablecido el servicio, procederemos con la gestión correspondiente de manera inmediata.</p><p>Agradecemos su comprensión y quedamos atentos a cualquier consulta adicional.</p>",
+      "variables": [],
+      "activo": true
+    }
+  ]
+}

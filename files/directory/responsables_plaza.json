@@ -1,0 +1,25 @@
+{
+  "responsables_plaza": [
+    { "responsable": "CARLOS QUIMIS", "plaza": "GUAYAQUIL", "tipo": "apoderado", "activo": true },
+    { "responsable": "RICARDO ESCALANTE", "plaza": "GUAYAQUIL", "tipo": "apoderado", "activo": true },
+    { "responsable": "TEYLOR URIÑA", "plaza": "GUAYAQUIL", "tipo": "apoderado", "activo": true },
+    { "responsable": "WALTER BALLADARES", "plaza": "GUAYAQUIL", "tipo": "apoderado", "activo": true },
+    { "responsable": "LISETH PARRALES", "plaza": "MANTA", "tipo": "apoderado", "activo": true },
+    { "responsable": "PAOLA HIDROVO", "plaza": "MANTA", "tipo": "apoderado", "activo": true },
+    { "responsable": "ALVARO APOLO", "plaza": "MACHALA", "tipo": "apoderado", "activo": true },
+    { "responsable": "FRANCISCO MORAN", "plaza": "MACHALA", "tipo": "apoderado", "activo": true },
+    { "responsable": "EMILIA POZO", "plaza": "CUENCA", "tipo": "apoderado", "activo": true },
+    { "responsable": "CARLOS PAREDES", "plaza": "ESMERALDAS", "tipo": "apoderado", "activo": true },
+    { "responsable": "MILDRED MOREIRA", "plaza": "SANTO DOMINGO", "tipo": "apoderado", "activo": true },
+
+    { "responsable": "NOTARÍA 38 DE GUAYAQUIL", "plaza": "GUAYAQUIL", "tipo": "notaria", "activo": true },
+    { "responsable": "NOTARÍA 20 DE GUAYAQUIL", "plaza": "GUAYAQUIL", "tipo": "notaria", "activo": true },
+    { "responsable": "NOTARÍA 3RA DE MANTA", "plaza": "MANTA", "tipo": "notaria", "activo": true },
+    { "responsable": "NOTARÍA 1RA DE MANTA", "plaza": "MANTA", "tipo": "notaria", "activo": true },
+    { "responsable": "NOTARÍA 6TA DE MACHALA", "plaza": "MACHALA", "tipo": "notaria", "activo": true },
+    { "responsable": "NOTARÍA 10MA DE MACHALA", "plaza": "MACHALA", "tipo": "notaria", "activo": true },
+    { "responsable": "NOTARÍA 1RA DE CUENCA", "plaza": "CUENCA", "tipo": "notaria", "activo": true },
+    { "responsable": "NOTARÍA 1RA DE ESMERALDAS", "plaza": "ESMERALDAS", "tipo": "notaria", "activo": true },
+    { "responsable": "NOTARÍA 8VA DE SANTO DOMINGO", "plaza": "SANTO DOMINGO", "tipo": "notaria", "activo": true }
+  ]
+}
